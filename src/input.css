@@ -21,3 +21,14 @@
 .open-menu {
   animation: open-menu 0.5s ease-in-out forwards;
 }
+@media (min-aspect-ratio: 3/2) {
+  main > section {
+    min-height: calc(100vh - 68px);
+  }
+}
+
+@media (max-aspect-ratio: 1/2) {
+  main > section {
+    min-height: calc(100vh - 68px);
+  }
+}

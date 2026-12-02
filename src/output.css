@@ -35,8 +35,6 @@
     --text-4xl--line-height: calc(2.5 / 2.25);
     --text-5xl: 3rem;
     --text-5xl--line-height: 1;
-    --text-8xl: 6rem;
-    --text-8xl--line-height: 1;
     --text-9xl: 8rem;
     --text-9xl--line-height: 1;
     --font-weight-medium: 500;
@@ -345,9 +343,6 @@
     margin-inline-start: calc(calc(var(--spacing) * 8) * var(--tw-space-x-reverse));
     margin-inline-end: calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-x-reverse)));
   }
-  .self-end {
-    align-self: flex-end;
-  }
   .rounded {
     border-radius: 0.25rem;
   }
@@ -395,9 +390,6 @@
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
   }
-  .px-6 {
-    padding-inline: calc(var(--spacing) * 6);
-  }
   .py-6 {
     padding-block: calc(var(--spacing) * 6);
   }
@@ -437,10 +429,6 @@
   .text-5xl {
     font-size: var(--text-5xl);
     line-height: var(--tw-leading, var(--text-5xl--line-height));
-  }
-  .text-8xl {
-    font-size: var(--text-8xl);
-    line-height: var(--tw-leading, var(--text-8xl--line-height));
   }
   .text-xl {
     font-size: var(--text-xl);
@@ -539,10 +527,6 @@
     --tw-translate-y: calc(var(--spacing) * 2);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
-  .before\:transform::before {
-    content: var(--tw-content);
-    transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
-  }
   .before\:rounded::before {
     content: var(--tw-content);
     border-radius: 0.25rem;
@@ -627,10 +611,6 @@
     --tw-translate-y: calc(var(--spacing) * 3);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
-  .after\:transform::after {
-    content: var(--tw-content);
-    transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
-  }
   .after\:rounded::after {
     content: var(--tw-content);
     border-radius: 0.25rem;
@@ -682,10 +662,6 @@
     .hover\:opacity-90:hover {
       opacity: 90%;
     }
-  }
-  .focus\:outline-none:focus {
-    --tw-outline-style: none;
-    outline-style: none;
   }
   .active\:bg-teal-500:active {
     background-color: var(--color-teal-500);
@@ -794,6 +770,16 @@
 }
 .open-menu {
   animation: open-menu 0.5s ease-in-out forwards;
+}
+@media (min-aspect-ratio: 3/2) {
+  main > section {
+    min-height: calc(100vh - 68px);
+  }
+}
+@media (max-aspect-ratio: 1/2) {
+  main > section {
+    min-height: calc(100vh - 68px);
+  }
 }
 @property --tw-rotate-x {
   syntax: "*";
